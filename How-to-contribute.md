@@ -59,6 +59,6 @@ make sure to follow following **commit message convention**:
 ## Move the issue to the Review Column and wait for feedback
 ![image](https://user-images.githubusercontent.com/92452678/227763429-50595674-7db5-4110-ae61-619cc4a7f1aa.png)
 
-A reviewer will take a look into the changes and returns it back to the `Open Column` in our issue board to either:
+A reviewer will take a look into the changes and returns it back to the `Open Column` to either:
 * finally merge 
 * or to set up the review comments
